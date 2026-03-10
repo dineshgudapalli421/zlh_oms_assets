@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="Validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../../sap/zsb_zdm_oms_combined/$metadata">
+        <edmx:Include Namespace="ZSB_ZDM_OMS_COMBINED" Alias="SAP"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="zsb_zdm_oms_combined_van.v1" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+            <Annotations Target="cds_zsi_zdm_oms_combined.I_EquipMaterialSerialNumberVHType/BusinessPartnerName">
+                <Annotation Term="UI.HiddenFilter"/>
+            </Annotations>
+            <Annotations Target="cds_zsi_zdm_oms_combined.I_EquipMaterialSerialNumberVHType/MaterialName">
+                <Annotation Term="UI.HiddenFilter"/>
+            </Annotations>
+            <Annotations Target="cds_zsi_zdm_oms_combined.I_EquipMaterialSerialNumberVHType/Customer">
+                <Annotation Term="UI.Hidden"/>
+            </Annotations>
+            <Annotations Target="cds_zsi_zdm_oms_combined.I_EquipMaterialSerialNumberVHType/Supplier">
+                <Annotation Term="UI.Hidden"/>
+            </Annotations>
+            <Annotations Target="cds_zsi_zdm_oms_combined.ZC_OMS_DATA_COMBINEDType/eid">
+                <Annotation Term="UI.Hidden"/>
+            </Annotations>
+            <Annotations Target="cds_zsi_zdm_oms_combined.ZC_OMS_DATA_COMBINEDType">
+                <Annotation Term="UI.Facets">
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Label" String="OMS"/>
+                            <PropertyValue Property="ID" String="OMS"/>
+                            <PropertyValue Property="Target" AnnotationPath="@UI.Identification"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.HeaderInfo">
+                    <Record>
+                        <PropertyValue Property="TypeName" String="OMSDetails"/>
+                        <PropertyValue Property="TypeNamePlural" String="OMSDetails"/>
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Label" String="OMSDetails"/>
+                                <PropertyValue Property="Value" Path="eid"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.Identification">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="OMS ID"/>
+                            <PropertyValue Property="Value" Path="id"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Unique ID"/>
+                            <PropertyValue Property="Value" Path="eid"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Service Order"/>
+                            <PropertyValue Property="Value" Path="serviceorder"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Meter Number"/>
+                            <PropertyValue Property="Value" Path="UtilitiesDevice"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Number"/>
+                            <PropertyValue Property="Value" Path="new_meter_num"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Flex Net"/>
+                            <PropertyValue Property="Value" Path="Flexnet"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Utilities Device Location"/>
+                            <PropertyValue Property="Value" Path="UtilsDeviceLocationLocation"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Category"/>
+                            <PropertyValue Property="Value" Path="category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Transfer"/>
+                            <PropertyValue Property="Value" Path="transf"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Corrected TX"/>
+                            <PropertyValue Property="Value" Path="corrected_tx"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Number"/>
+                            <PropertyValue Property="Value" Path="new_tx_num"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Additional Info"/>
+                            <PropertyValue Property="Value" Path="additional_info"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Additional Notes"/>
+                            <PropertyValue Property="Value" Path="additional_notes"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Security Seal"/>
+                            <PropertyValue Property="Value" Path="new_security_seal"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Flexnet"/>
+                            <PropertyValue Property="Value" Path="new_meter_flexnet"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading KWH"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading W"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading VA"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading KWH"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading W"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading VA"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading KWH"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading W"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading VA"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading KWH"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading W"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading VA"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Comm Equip"/>
+                            <PropertyValue Property="Value" Path="ex_comm_equip"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Comm Address"/>
+                            <PropertyValue Property="Value" Path="ex_comm_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Readonly PWD"/>
+                            <PropertyValue Property="Value" Path="ex_readonly_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Location"/>
+                            <PropertyValue Property="Value" Path="new_meter_Location"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Billing PWD"/>
+                            <PropertyValue Property="Value" Path="new_billing_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Readonly PWD"/>
+                            <PropertyValue Property="Value" Path="new_readonly_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Pulse Weight"/>
+                            <PropertyValue Property="Value" Path="new_pulse_weight"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New KH Value"/>
+                            <PropertyValue Property="Value" Path="new_kh_value"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Comm Equip"/>
+                            <PropertyValue Property="Value" Path="new_comm_equip"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Comm Address"/>
+                            <PropertyValue Property="Value" Path="new_comm_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Device Category"/>
+                            <PropertyValue Property="Value" Path="new_device_category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Existing Device Category"/>
+                            <PropertyValue Property="Value" Path="ex_device_category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Function Class"/>
+                            <PropertyValue Property="Value" Path="new_func_class"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Wind Numerator"/>
+                            <PropertyValue Property="Value" Path="new_tx_wind_numer"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Wind Denominator"/>
+                            <PropertyValue Property="Value" Path="new_tx_wind_denom"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Time Sync Required"/>
+                            <PropertyValue Property="Value" Path="time_sync_req"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Set MPASS"/>
+                            <PropertyValue Property="Value" Path="set_mpass"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Install RF"/>
+                            <PropertyValue Property="Value" Path="install_rf"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Convert EL"/>
+                            <PropertyValue Property="Value" Path="convert_el"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="AC Demarc Install"/>
+                            <PropertyValue Property="Value" Path="ac_demarc_install"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="IVP"/>
+                            <PropertyValue Property="Value" Path="ivp"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Removed"/>
+                            <PropertyValue Property="Value" Path="removed"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Service Address"/>
+                            <PropertyValue Property="Value" Path="service_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Other Task"/>
+                            <PropertyValue Property="Value" Path="other_task"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Meter Action"/>
+                            <PropertyValue Property="Value" Path="meter_action"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.LineItem">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="OMS ID"/>
+                            <PropertyValue Property="Value" Path="id"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Unique ID"/>
+                            <PropertyValue Property="Value" Path="eid"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Service Order"/>
+                            <PropertyValue Property="Value" Path="serviceorder"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Meter Number"/>
+                            <PropertyValue Property="Value" Path="UtilitiesDevice"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Number"/>
+                            <PropertyValue Property="Value" Path="new_meter_num"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Flex Net"/>
+                            <PropertyValue Property="Value" Path="Flexnet"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Utilities Device Location"/>
+                            <PropertyValue Property="Value" Path="UtilsDeviceLocationLocation"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Category"/>
+                            <PropertyValue Property="Value" Path="category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Transfer"/>
+                            <PropertyValue Property="Value" Path="transf"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Corrected TX"/>
+                            <PropertyValue Property="Value" Path="corrected_tx"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Number"/>
+                            <PropertyValue Property="Value" Path="new_tx_num"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Additional Info"/>
+                            <PropertyValue Property="Value" Path="additional_info"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Additional Notes"/>
+                            <PropertyValue Property="Value" Path="additional_notes"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Security Seal"/>
+                            <PropertyValue Property="Value" Path="new_security_seal"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Flexnet"/>
+                            <PropertyValue Property="Value" Path="new_meter_flexnet"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading KWH"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading W"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Delivered Reading VA"/>
+                            <PropertyValue Property="Value" Path="old_delivered_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading KWH"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading W"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Old Received Reading VA"/>
+                            <PropertyValue Property="Value" Path="old_recieved_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading KWH"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading W"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Delivered Reading VA"/>
+                            <PropertyValue Property="Value" Path="new_delivered_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading KWH"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_kwh"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading W"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_w"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Received Reading VA"/>
+                            <PropertyValue Property="Value" Path="new_recieved_reading_va"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Comm Equip"/>
+                            <PropertyValue Property="Value" Path="ex_comm_equip"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Comm Address"/>
+                            <PropertyValue Property="Value" Path="ex_comm_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="External Readonly PWD"/>
+                            <PropertyValue Property="Value" Path="ex_readonly_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Meter Location"/>
+                            <PropertyValue Property="Value" Path="new_meter_Location"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Billing PWD"/>
+                            <PropertyValue Property="Value" Path="new_billing_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Readonly PWD"/>
+                            <PropertyValue Property="Value" Path="new_readonly_pwd"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Pulse Weight"/>
+                            <PropertyValue Property="Value" Path="new_pulse_weight"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New KH Value"/>
+                            <PropertyValue Property="Value" Path="new_kh_value"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Comm Equip"/>
+                            <PropertyValue Property="Value" Path="new_comm_equip"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Comm Address"/>
+                            <PropertyValue Property="Value" Path="new_comm_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Device Category"/>
+                            <PropertyValue Property="Value" Path="new_device_category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Existing Device Category"/>
+                            <PropertyValue Property="Value" Path="ex_device_category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New Function Class"/>
+                            <PropertyValue Property="Value" Path="new_func_class"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Wind Numerator"/>
+                            <PropertyValue Property="Value" Path="new_tx_wind_numer"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="New TX Wind Denominator"/>
+                            <PropertyValue Property="Value" Path="new_tx_wind_denom"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Time Sync Required"/>
+                            <PropertyValue Property="Value" Path="time_sync_req"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Set MPASS"/>
+                            <PropertyValue Property="Value" Path="set_mpass"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Install RF"/>
+                            <PropertyValue Property="Value" Path="install_rf"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Convert EL"/>
+                            <PropertyValue Property="Value" Path="convert_el"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="AC Demarc Install"/>
+                            <PropertyValue Property="Value" Path="ac_demarc_install"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="IVP"/>
+                            <PropertyValue Property="Value" Path="ivp"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Removed"/>
+                            <PropertyValue Property="Value" Path="removed"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Service Address"/>
+                            <PropertyValue Property="Value" Path="service_addr"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Other Task"/>
+                            <PropertyValue Property="Value" Path="other_task"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Meter Action"/>
+                            <PropertyValue Property="Value" Path="meter_action"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>serviceorder</PropertyPath>
+                        <PropertyPath>new_meter_num</PropertyPath>
+                        <PropertyPath>UtilitiesDevice</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
